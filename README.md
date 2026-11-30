@@ -11,7 +11,7 @@ This repository contains the numerical implementations and experimental reproduc
 
 ## 2. Directory Structure
 - `src/`: Core reusable algorithms implemented from scratch in pure NumPy (`pca.py`, `lda.py`, `classifier.py`, `data.py`, `plotting.py`).
-- `experiments/`: Scripts for executing experimental setups (e.g., `c3_digits_pca_vs_lda.py`).
+- `experiments/`: Scripts for executing experimental setups.
 - `outputs/`: Automatically generated publication-ready figures (`.png`, `.pdf`) and LaTeX tables (`.tex`, `.csv`).
 - `run_all.py`: Master pipeline execution script.
 
