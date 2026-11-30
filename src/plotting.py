@@ -13,14 +13,6 @@ def plot_side_by_side_2d(
 ):
     """
     Generate side-by-side scatter plots for PCA vs. LDA 2D projections.
-    
-    Parameters:
-    -----------
-    X_pca : np.ndarray of shape (N, 2)
-    X_lda : np.ndarray of shape (N, 2)
-    y : np.ndarray of shape (N,)
-    class_labels : dict, mapping class index to display name (e.g., {0: 'Digit 0'})
-    save_path : str or None, base path without extension to save both .png and .pdf
     """
     fig, axes = plt.subplots(1, 2, figsize=(14, 6))
     colors = ['#1f77b4', '#ff7f0e', '#2ca02c', '#d62728', '#9467bd']

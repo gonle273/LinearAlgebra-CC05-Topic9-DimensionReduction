@@ -11,11 +11,6 @@ class MyLDA:
     """
     Multiclass Linear Discriminant Analysis (LDA).
     Maximizes Fisher's criterion: J(w) = (w^T * S_B * w) / (w^T * S_W * w).
-    
-    Parameters:
-    -----------
-    n_components : int
-        Number of discriminant directions to retain (at most n_classes - 1).
     """
     def __init__(self, n_components=2):
         self.n_components = n_components
@@ -24,13 +19,6 @@ class MyLDA:
     def fit(self, X, y):
         """
         Compute within-class scatter (S_W) and between-class scatter (S_B).
-        
-        Parameters:
-        -----------
-        X : np.ndarray of shape (N, D)
-            Data matrix.
-        y : np.ndarray of shape (N,)
-            Target class labels.
         """
         classes = np.unique(y) # unique class labels
         D = X.shape[1] # number of features

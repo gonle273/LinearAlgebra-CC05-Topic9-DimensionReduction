@@ -9,11 +9,6 @@ import numpy as np
 class MyPCA:
     """
     Principal Component Analysis (PCA) via Singular Value Decomposition (SVD).
-    
-    Parameters:
-    -----------
-    n_components : int
-        Number of principal components to keep (default: 2).
     """
     def __init__(self, n_components=2):
         self.n_components = n_components
@@ -25,11 +20,6 @@ class MyPCA:
     def fit(self, X):
         """
         Fit the model with data matrix X.
-        
-        Parameters:
-        -----------
-        X : np.ndarray of shape (N, D)
-            Training data, where N is samples and D is features.
         """
         N = X.shape[0]
         # Step 1: Zero-center the data

@@ -7,7 +7,7 @@ import numpy as np
 
 
 class NearestMeanClassifier:
-    """A simple minimum-distance-to-mean classifier."""
+    """A minimum-distance-to-mean classifier."""
     def __init__(self):
         self.centroids_ = {}
         self.classes_ = None
@@ -15,11 +15,6 @@ class NearestMeanClassifier:
     def fit(self, X, y):
         """
         Compute class centroids in the feature space.
-        
-        Parameters:
-        -----------
-        X : np.ndarray of shape (N, D)
-        y : np.ndarray of shape (N,)
         """
         self.classes_ = np.unique(y)
         for c in self.classes_:
@@ -29,14 +24,6 @@ class NearestMeanClassifier:
     def predict(self, X):
         """
         Predict class labels for samples in X.
-        
-        Parameters:
-        -----------
-        X : np.ndarray of shape (N, D)
-        
-        Returns:
-        --------
-        y_pred : np.ndarray of shape (N,)
         """
         predictions = []
         for sample in X:
